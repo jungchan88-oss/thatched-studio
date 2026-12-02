@@ -178,3 +178,38 @@ body { font-size: 15px; word-break: keep-all; }
   .site-header nav { justify-content: space-between; gap: 8px; }
   .project-navigation { gap: 16px; margin-bottom: 36px; }
 }
+
+/* Project scope and opening photo */
+.archive-grid .card-role {
+  grid-column: 2 / -1;
+  grid-row: 2;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.archive-grid .card-caption > span.card-meta { grid-column: 3; grid-row: 1; }
+.reviewed-project-heading { margin-block: 32px 22px; }
+.reviewed-gallery { gap: 0; }
+.reviewed-gallery > figure + figure { margin-top: 64px; }
+.reviewed-gallery .project-notes {
+  width: 100%;
+  max-width: 1120px;
+  margin: 20px auto 40px;
+}
+.project-notes .project-overview {
+  margin: 0 auto 12px;
+  font-size: 15px;
+  line-height: 1.75;
+}
+.project-notes .project-facts { margin-top: 8px; }
+.project-notes .project-facts summary {
+  text-align: left;
+  padding-inline: 0;
+}
+@media (max-width: 640px) {
+  .archive-grid .card-caption:has(.card-role) { grid-template-rows: 42px 1fr auto; }
+  .archive-grid .card-role { grid-column: 1; }
+  .archive-grid .card-caption > span.card-meta { grid-column: 1; grid-row: 3; }
+  .reviewed-project-heading { margin-block: 20px 16px; }
+  .reviewed-gallery > figure + figure { margin-top: 38px; }
+  .reviewed-gallery .project-notes { margin-block: 16px 28px; }
+}
